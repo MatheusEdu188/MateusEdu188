@@ -23,7 +23,7 @@
 ## 📊 Linguagens que mais uso
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusEdu188&layout=compact&theme=dark)
 
-## 📈 Objetivos 2025
+## 📈 Objetivos 2026
 🌐 Melhorar minhas habilidades em programação web  
 🤝 Desenvolver projetos colaborativos  
 
